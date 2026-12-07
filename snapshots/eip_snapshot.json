@@ -1121,6 +1121,7 @@
         "2718",
         "2930",
         "4844",
+        "6493",
         "7495",
         "7702",
         "7916",
@@ -1191,8 +1192,7 @@
       "author": "Etan Kissling (@etan-status), Gajinder Singh (@g11tech), Matt Garnett (@lightclient), Vitalik Buterin (@vbuterin)",
       "created": "2023-02-24",
       "requires": [
-        "6404",
-        "6466"
+        "8526"
       ],
       "fileName": "eip-6493.md"
     },
@@ -1390,7 +1390,7 @@
       "proposalType": "EIP",
       "number": "7495",
       "title": "SSZ ProgressiveContainer",
-      "status": "Review",
+      "status": "Last Call",
       "type": "Standards Track",
       "category": "Core",
       "author": "Etan Kissling (@etan-status), Cayman (@wemeetagain)",
@@ -1547,7 +1547,7 @@
       "proposalType": "EIP",
       "number": "7688",
       "title": "Forward Compatible Consensus Data Structures",
-      "status": "Review",
+      "status": "Last Call",
       "type": "Standards Track",
       "category": "Core",
       "author": "Etan Kissling (@etan-status), Cayman (@wemeetagain)",
@@ -1813,7 +1813,10 @@
       "created": "2024-11-01",
       "requires": [
         "2718",
+        "7685",
         "7732",
+        "7928",
+        "7934",
         "8037"
       ],
       "fileName": "eip-7805.md"
@@ -2064,7 +2067,7 @@
       "proposalType": "EIP",
       "number": "7916",
       "title": "SSZ ProgressiveList",
-      "status": "Review",
+      "status": "Last Call",
       "type": "Standards Track",
       "category": "Core",
       "author": "Zsolt Felföldi (@zsfelfoldi), Cayman (@wemeetagain), Etan Kissling (@etan-status)",
@@ -3558,7 +3561,7 @@
       "status": "Last Call",
       "type": "Standards Track",
       "category": "Core",
-      "author": "Cayman (@wemeetagain), Nico Flaig <nflaig@protonmail.com>, Felix Lange <fjl@ethereum.org>, Justin Traglia <jtraglia@ethereum.org>",
+      "author": "Cayman (@wemeetagain), Nico Flaig (@nflaig), Felix Lange (@fjl), Justin Traglia (@jtraglia)",
       "created": "2026-05-22",
       "requires": [
         "1559",
@@ -4276,6 +4279,23 @@
     },
     {
       "proposalType": "EIP",
+      "number": "8483",
+      "title": "Post-Quantum Material Registration",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "Core",
+      "author": "Potuz (@potuz), Justin Traglia (@jtraglia), Ignacio Hagopian (@jsign)",
+      "created": "2026-11-02",
+      "requires": [
+        "7002",
+        "7251",
+        "7685",
+        "7732"
+      ],
+      "fileName": "eip-8483.md"
+    },
+    {
+      "proposalType": "EIP",
       "number": "8488",
       "title": "Versioned Opcodes for Gas Repricing",
       "status": "Draft",
@@ -4351,6 +4371,39 @@
         "8408"
       ],
       "fileName": "eip-8512.md"
+    },
+    {
+      "proposalType": "EIP",
+      "number": "8526",
+      "title": "SSZ Keccak Merkleization",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "Core",
+      "author": "Etan Kissling (@etan-status), Ben Adams (@benaadams), Tamaghna Choudhuri (@RazorClient), Kevaundray Wedderburn (@kevaundray)",
+      "created": "2026-11-30",
+      "requires": [
+        "7495",
+        "7916",
+        "8016"
+      ],
+      "fileName": "eip-8526.md"
+    },
+    {
+      "proposalType": "EIP",
+      "number": "8530",
+      "title": "Post-Quantum Consensus Signatures",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "Core",
+      "author": "Justin Traglia (@jtraglia), Mikhail Kalinin (@mkalinin), Kevaundray Wedderburn (@kevaundray), Potuz (@potuz)",
+      "created": "2026-12-03",
+      "requires": [
+        "7732",
+        "8025",
+        "8205",
+        "8483"
+      ],
+      "fileName": "eip-8530.md"
     },
     {
       "proposalType": "EIP",
@@ -10386,6 +10439,22 @@
     },
     {
       "proposalType": "ERC",
+      "number": "8165",
+      "title": "Agentic Onchain Operations",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Qin Wang (@qinwang-git), Ruiqiang Li (@richard-620), Saber Yu (@OniReimu), Shiping Chen <shiping.chen@data61.csiro.au>",
+      "created": "2026-02-18",
+      "requires": [
+        "165",
+        "712",
+        "1271"
+      ],
+      "fileName": "erc-8165.md"
+    },
+    {
+      "proposalType": "ERC",
       "number": "8167",
       "title": "Modular Dispatch Proxies",
       "status": "Final",
@@ -10525,6 +10594,25 @@
     },
     {
       "proposalType": "ERC",
+      "number": "8214",
+      "title": "Buy Now Pay Later (BNPL)",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Ahmad Sghaier Omar (@asghaier76), Emanuel Ortiz (@emaortiz)",
+      "created": "2026-03-31",
+      "requires": [
+        "20",
+        "165",
+        "712",
+        "1271",
+        "2612",
+        "3009"
+      ],
+      "fileName": "erc-8214.md"
+    },
+    {
+      "proposalType": "ERC",
       "number": "8217",
       "title": "Agent NFT Identity Bindings",
       "status": "Draft",
@@ -10553,6 +10641,22 @@
         "1271"
       ],
       "fileName": "erc-8226.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8234",
+      "title": "Referable NFTs Authorization",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Ruiqiang Li (@richard-620) <richard.620.research@gmail.com>, Qin Wang <qin.wang@data61.csiro.au>, Shiping Chen <shiping.chen@data61.csiro.au>, Saber Yu (@OniReimu), John Le <johnle@uow.edu.au>, Brian Yecies <byecies@uow.edu.au>",
+      "created": "2026-04-16",
+      "requires": [
+        "165",
+        "191",
+        "721"
+      ],
+      "fileName": "erc-8234.md"
     },
     {
       "proposalType": "ERC",
@@ -10600,6 +10704,21 @@
     },
     {
       "proposalType": "ERC",
+      "number": "8260",
+      "title": "Dive Log",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Brad Myrick (@BradMyrick)",
+      "created": "2026-05-09",
+      "requires": [
+        "165",
+        "712"
+      ],
+      "fileName": "erc-8260.md"
+    },
+    {
+      "proposalType": "ERC",
       "number": "8262",
       "title": "Zero-Knowledge Compliance Oracle",
       "status": "Review",
@@ -10626,6 +10745,36 @@
         "1153"
       ],
       "fileName": "erc-8273.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8274",
+      "title": "AI Inference Proof Verification",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "JimmyShi22 (@JimmyShi22) <jimmyshixiang22@gmail.com>, Damonzwicker (@damonzwicker), TMerlini (@TMerlini), babyblueviper1 (@babyblueviper1)",
+      "created": "2026-05-26",
+      "requires": [
+        "165"
+      ],
+      "fileName": "erc-8274.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8281",
+      "title": "Observation Commitment Protocol",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Damon Zwicker (@damonzwicker) <damon@ocp-labs.org>",
+      "created": "2026-06-03",
+      "requires": [
+        "55",
+        "155",
+        "165"
+      ],
+      "fileName": "erc-8281.md"
     },
     {
       "proposalType": "ERC",
@@ -10656,6 +10805,64 @@
     },
     {
       "proposalType": "ERC",
+      "number": "8294",
+      "title": "Validation Network for ERC-8004",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Chris \"Jinx\" Jenkins (@TheFeloniousMonk), Luis Correa de Leon (@luyzdeleon), Bryan White (@bryanchriswhite), Tiago Merlini (@TMerlini), Tracie C Myers (@Traciecmyers)",
+      "created": "2026-04-13",
+      "requires": [
+        "165",
+        "712",
+        "8004"
+      ],
+      "fileName": "erc-8294.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8299",
+      "title": "WYRIWE — Input Provenance for AI Inference",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Tiago Merlini (@TMerlini), Vincent Wu (@TruthAnchor-AI), Damon Zwicker (@damonzwicker), Jimmy Shi (@JimmyShi22), babyblueviper1 (@babyblueviper1)",
+      "created": "2026-05-28",
+      "requires": [
+        "712",
+        "8004"
+      ],
+      "fileName": "erc-8299.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8301",
+      "title": "AI Agent Execution",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "JimmyShi22 (@JimmyShi22) <jimmyshixiang22@gmail.com>, Faisal Firdani (@zexoverz)",
+      "created": "2026-06-15",
+      "requires": [],
+      "fileName": "erc-8301.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8309",
+      "title": "Gateway Mesh Sync Protocol for CCIP-Read",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Tiago Merlini (@TMerlini) <merloproductions@gmail.com>, Damon Zwicker (@damonzwicker), Jimmy Shi (@JimmyShi22)",
+      "created": "2026-06-13",
+      "requires": [
+        "191",
+        "3668"
+      ],
+      "fileName": "erc-8309.md"
+    },
+    {
+      "proposalType": "ERC",
       "number": "8316",
       "title": "Programmable Settlement Locks",
       "status": "Draft",
@@ -10665,6 +10872,18 @@
       "created": "2026-06-25",
       "requires": [],
       "fileName": "erc-8316.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8319",
+      "title": "Regulatory Compliance Protocol",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Jinwook Kim (@jay-oraclizer), Rob Viglione <rob@horizenlabs.io>, Dan Spuller <dan@theblockchainassociation.org>",
+      "created": "2026-07-03",
+      "requires": [],
+      "fileName": "erc-8319.md"
     },
     {
       "proposalType": "ERC",
@@ -10681,6 +10900,23 @@
         "1271"
       ],
       "fileName": "erc-8320.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8323",
+      "title": "Source-Token Agent Binding for ERC-8004",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Tiago Merlini (@TMerlini) <merloproductions@gmail.com>, babyblueviper1 (@babyblueviper1)",
+      "created": "2026-07-08",
+      "requires": [
+        "165",
+        "721",
+        "6551",
+        "8004"
+      ],
+      "fileName": "erc-8323.md"
     },
     {
       "proposalType": "ERC",
@@ -10866,6 +11102,34 @@
     },
     {
       "proposalType": "ERC",
+      "number": "8356",
+      "title": "Purpose-Bound Third-Party Data Consent",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Daniel Uribe (@duribebe)",
+      "created": "2026-07-30",
+      "requires": [
+        "165",
+        "712",
+        "1271"
+      ],
+      "fileName": "erc-8356.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8373",
+      "title": "Post-Quantum Anchored Key-Binding",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Tiago Merlini (@TMerlini), babyblueviper (@babyblueviper1), Pavlo Tvardovskyi (@pipavlo82), Matthias Hauser (@0x2kNJ), Faisal Firdani (@zexoverz)",
+      "created": "2026-08-05",
+      "requires": [],
+      "fileName": "erc-8373.md"
+    },
+    {
+      "proposalType": "ERC",
       "number": "8376",
       "title": "Token Launch Abuse Detection and Remediation",
       "status": "Review",
@@ -10907,6 +11171,22 @@
       "created": "2020-08-20",
       "requires": [],
       "fileName": "erc-838.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8382",
+      "title": "Private Referable NFTs",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Ruiqiang Li (@richard-620) <richard.620.research@gmail.com>, Qin Wang <qin.wang@data61.csiro.au>, Shiping Chen <shiping.chen@data61.csiro.au>, Saber Yu (@OniReimu), Brian Yecies <byecies@uow.edu.au>, John Le <johnle@uow.edu.au>",
+      "created": "2026-08-17",
+      "requires": [
+        "165",
+        "721",
+        "5521"
+      ],
+      "fileName": "erc-8382.md"
     },
     {
       "proposalType": "ERC",
@@ -11097,9 +11377,29 @@
     },
     {
       "proposalType": "ERC",
+      "number": "8434",
+      "title": "Agent Identity (AID)",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Gary Yang (@garyyang-finchip)",
+      "created": "2026-09-30",
+      "requires": [
+        "55",
+        "155",
+        "165",
+        "712",
+        "1271",
+        "8004",
+        "8419"
+      ],
+      "fileName": "erc-8434.md"
+    },
+    {
+      "proposalType": "ERC",
       "number": "8436",
       "title": "Agent Collective Decision Framework",
-      "status": "Draft",
+      "status": "Review",
       "type": "Standards Track",
       "category": "ERC",
       "author": "Gary Yang (@garyyang-finchip)",
@@ -11143,6 +11443,18 @@
         "6538"
       ],
       "fileName": "erc-8441.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8443",
+      "title": "Quantum Bridge Shield",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Quantova Inc (@quantova-inc)",
+      "created": "2026-10-14",
+      "requires": [],
+      "fileName": "erc-8443.md"
     },
     {
       "proposalType": "ERC",
@@ -11231,6 +11543,177 @@
     },
     {
       "proposalType": "ERC",
+      "number": "8454",
+      "title": "AIFi Unit Framework",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Gary Yang (@garyyang-finchip)",
+      "created": "2026-10-21",
+      "requires": [
+        "165",
+        "712",
+        "1271"
+      ],
+      "fileName": "erc-8454.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8458",
+      "title": "Agent Income Statements",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Priors contributors (@priors-agents)",
+      "created": "2026-10-20",
+      "requires": [
+        "20",
+        "55",
+        "165",
+        "721",
+        "8004"
+      ],
+      "fileName": "erc-8458.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8459",
+      "title": "Creator Fee Rights",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Priors contributors (@priors-agents)",
+      "created": "2026-10-20",
+      "requires": [
+        "20",
+        "165"
+      ],
+      "fileName": "erc-8459.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8460",
+      "title": "Agent Credit Lines",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Priors contributors (@priors-agents)",
+      "created": "2026-10-20",
+      "requires": [
+        "20",
+        "165",
+        "721"
+      ],
+      "fileName": "erc-8460.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8461",
+      "title": "Agent Default Registry",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Priors contributors (@priors-agents)",
+      "created": "2026-10-20",
+      "requires": [
+        "165",
+        "721"
+      ],
+      "fileName": "erc-8461.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8462",
+      "title": "Token Launch Declarations",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Priors contributors (@priors-agents)",
+      "created": "2026-10-20",
+      "requires": [
+        "165",
+        "712",
+        "721",
+        "1271",
+        "8004",
+        "8376"
+      ],
+      "fileName": "erc-8462.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8463",
+      "title": "Pool Liquidity Locks",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Priors contributors (@priors-agents)",
+      "created": "2026-10-20",
+      "requires": [
+        "20",
+        "165",
+        "721",
+        "8376"
+      ],
+      "fileName": "erc-8463.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8464",
+      "title": "Agent Repay-First Payees",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Priors contributors (@priors-agents)",
+      "created": "2026-10-20",
+      "requires": [
+        "20",
+        "165",
+        "721",
+        "7254",
+        "8183"
+      ],
+      "fileName": "erc-8464.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8465",
+      "title": "Credit-Matched Liquidity",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Priors contributors (@priors-agents)",
+      "created": "2026-10-20",
+      "requires": [
+        "20",
+        "165",
+        "721"
+      ],
+      "fileName": "erc-8465.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8466",
+      "title": "Agent Credit History",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Priors contributors (@priors-agents)",
+      "created": "2026-10-20",
+      "requires": [
+        "20",
+        "55",
+        "173",
+        "712",
+        "1271",
+        "7930",
+        "8004",
+        "8092"
+      ],
+      "fileName": "erc-8466.md"
+    },
+    {
+      "proposalType": "ERC",
       "number": "8467",
       "title": "Agent Credit Backers",
       "status": "Draft",
@@ -11260,6 +11743,21 @@
         "165"
       ],
       "fileName": "erc-8468.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8469",
+      "title": "Sealed-Bid Award Mechanism for Task Tenders",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Shenton Yan (@shentonyan)",
+      "created": "2026-10-27",
+      "requires": [
+        "20",
+        "165"
+      ],
+      "fileName": "erc-8469.md"
     },
     {
       "proposalType": "ERC",
@@ -11326,6 +11824,24 @@
         "8004"
       ],
       "fileName": "erc-8478.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8480",
+      "title": "Sovereign Multi-Issuer Cross-Chain Transfer",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Tao Tang (@0xsptt) <supu.tt@ant-intl.com>, Zhe Han (@iampkuhz) <hanzhe.hz@ant-intl.com>, Shenglong Chen (@bladechen) <shenglong.chensl@ant-intl.com>, Dasong Ji (@jidasong) <dasong.jds@ant-intl.com>, Ray Liu (@xiaoliuray007) <xiaoliu.lr@ant-intl.com>, Shenyan Liu <shenyan.liu@antgroup.com>, Hao Zou (@BruceZH0915) <situ.zh@antgroup.com>, Wenqi Zhang <zwq459524@ant-intl.com>, ShanShan Yuan (@xuanyuan) <yuanshanshan.yss@ant-intl.com>, Xiangyu Gao (@GXY1122) <ruiqi.gxy@ant-intl.com>, Siyuan Zheng (@andrewcoder666) <zhengsiyuan.zsy@antgroup.com>",
+      "created": "2026-10-08",
+      "requires": [
+        "2",
+        "20",
+        "155",
+        "165",
+        "712"
+      ],
+      "fileName": "erc-8480.md"
     },
     {
       "proposalType": "ERC",
@@ -11396,6 +11912,22 @@
     },
     {
       "proposalType": "ERC",
+      "number": "8492",
+      "title": "Settlement Deductions for Task Escrows",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Ben (@unicore-gpu)",
+      "created": "2026-11-09",
+      "requires": [
+        "20",
+        "165",
+        "7702"
+      ],
+      "fileName": "erc-8492.md"
+    },
+    {
+      "proposalType": "ERC",
       "number": "8493",
       "title": "Onchain URI Scheme",
       "status": "Draft",
@@ -11434,7 +11966,7 @@
       "status": "Draft",
       "type": "Standards Track",
       "category": "ERC",
-      "author": "XiaoHai (@XiaoHai67890)",
+      "author": "XiaoHai (@XiaoHai67890), lanhubiji, Malingshu (@Toby1009), Jintol (@JintolChan), Ray (@3956ray)",
       "created": "2026-11-13",
       "requires": [
         "165",
@@ -11530,6 +12062,87 @@
       "created": "2026-11-24",
       "requires": [],
       "fileName": "erc-8517.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8519",
+      "title": "Post-Quantum Validator and Builder Keystore",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Manu Nalepa (@nalepae)",
+      "created": "2026-11-25",
+      "requires": [
+        "2335",
+        "8517"
+      ],
+      "fileName": "erc-8519.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8520",
+      "title": "ERC-721 Composition Extension",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Antonio Ferraioli (@antferr)",
+      "created": "2026-11-26",
+      "requires": [
+        "20",
+        "165",
+        "721",
+        "1271",
+        "6551",
+        "7528",
+        "8423"
+      ],
+      "fileName": "erc-8520.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8524",
+      "title": "Cryptographic Proof Attachment",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Nidhal Ferjani (@nidhal-ferjani)",
+      "created": "2026-11-27",
+      "requires": [
+        "165"
+      ],
+      "fileName": "erc-8524.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8525",
+      "title": "FHE Interaction Framework",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Gary Yang (@garyyang-finchip)",
+      "created": "2026-11-28",
+      "requires": [
+        "165",
+        "712",
+        "1271"
+      ],
+      "fileName": "erc-8525.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8527",
+      "title": "Serial-Numbered ERC-20 Tokens",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Yi Cai (@YeeTsai) <yee.tsai@gmail.com>, Yan Meng (@ymonk) <myan@unizon.au>, Shiping Chen <shiping.chen@csiro.au>",
+      "created": "2026-11-16",
+      "requires": [
+        "20",
+        "165",
+        "6093"
+      ],
+      "fileName": "erc-8527.md"
     },
     {
       "proposalType": "ERC",
@@ -11764,5 +12377,5 @@
       "fileName": "rip-7993.md"
     }
   ],
-  "fetchedAt": "2026-11-30T09:03:27.109Z"
+  "fetchedAt": "2026-12-07T09:03:30.724Z"
 }
