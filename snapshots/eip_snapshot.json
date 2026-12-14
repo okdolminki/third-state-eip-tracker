@@ -1925,7 +1925,8 @@
       "author": "Liyi Guo (@colinlyguo), Nicolas Consigny (@nconsigny)",
       "created": "2024-12-27",
       "requires": [
-        "7702"
+        "7702",
+        "8038"
       ],
       "fileName": "eip-7851.md"
     },
@@ -3007,7 +3008,7 @@
       "status": "Draft",
       "type": "Standards Track",
       "category": "Core",
-      "author": "Vitalik Buterin (@vbuterin), lightclient (@lightclient), Felix Lange (@fjl), Yoav Weiss (@yoavw), Alex Forshtat (@forshtat), Dror Tirosh (@drortirosh), Shahaf Nacson (@shahafn), Derek Chiang (@derekchiang), Toni Wahrstätter (@nerolation), Stavros Vlachakis (@svlachakis)",
+      "author": "Vitalik Buterin (@vbuterin), lightclient (@lightclient), Felix Lange (@fjl), Yoav Weiss (@yoavw), Alex Forshtat (@forshtat), Dror Tirosh (@drortirosh), Shahaf Nacson (@shahafn), Derek Chiang (@derekchiang), Toni Wahrstätter (@nerolation), Stavros Vlachakis (@svlachakis), Thomas Thiery (@soispoke)",
       "created": "2026-01-29",
       "requires": [
         "1559",
@@ -3021,6 +3022,7 @@
         "7708",
         "7778",
         "7825",
+        "7851",
         "7976",
         "8037"
       ],
@@ -3098,6 +3100,7 @@
       "author": "Liyi Guo (@colinlyguo), Nicolas Consigny (@nconsigny)",
       "created": "2026-02-09",
       "requires": [
+        "1153",
         "3607",
         "7702",
         "8038"
@@ -3185,13 +3188,18 @@
       "proposalType": "EIP",
       "number": "8182",
       "title": "Private ETH and ERC-20 Transfers",
-      "status": "Review",
+      "status": "Draft",
       "type": "Standards Track",
       "category": "Core",
       "author": "Tom Lehman (@RogerPodacter)",
       "created": "2026-03-03",
       "requires": [
-        "20"
+        "20",
+        "8037",
+        "8141",
+        "8250",
+        "8272",
+        "8288"
       ],
       "fileName": "eip-8182.md"
     },
@@ -3742,6 +3750,7 @@
       "author": "Alex Forshtat (@forshtat)",
       "created": "2026-06-25",
       "requires": [
+        "1967",
         "7201",
         "7730",
         "8042"
@@ -4024,6 +4033,26 @@
     },
     {
       "proposalType": "EIP",
+      "number": "8394",
+      "title": "Post-quantum-ready deposit contract",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "Core",
+      "author": "Kevaundray Wedderburn (@kevaundray), Tom Wambsgans (@tomWambsgans)",
+      "created": "2026-08-23",
+      "requires": [
+        "1559",
+        "6110",
+        "7002",
+        "7251",
+        "7685",
+        "7997",
+        "8483"
+      ],
+      "fileName": "eip-8394.md"
+    },
+    {
+      "proposalType": "EIP",
       "number": "8397",
       "title": "Frame Authenticator Signatures",
       "status": "Draft",
@@ -4070,7 +4099,7 @@
     {
       "proposalType": "EIP",
       "number": "8425",
-      "title": "Quantum Freeze and Account Recovery",
+      "title": "secp256k1 Retirement and Account Recovery",
       "status": "Draft",
       "type": "Standards Track",
       "category": "Core",
@@ -4079,8 +4108,11 @@
       "requires": [
         "2929",
         "7702",
-        "8141",
-        "8298"
+        "7851",
+        "7928",
+        "8037",
+        "8038",
+        "8141"
       ],
       "fileName": "eip-8425.md"
     },
@@ -4284,7 +4316,7 @@
       "status": "Draft",
       "type": "Standards Track",
       "category": "Core",
-      "author": "Potuz (@potuz), Justin Traglia (@jtraglia), Ignacio Hagopian (@jsign)",
+      "author": "Potuz (@potuz), Justin Traglia (@jtraglia), Ignacio Hagopian (@jsign), Toni Wahrstätter (@nerolation)",
       "created": "2026-11-02",
       "requires": [
         "7002",
@@ -10017,8 +10049,7 @@
       "created": "2025-09-30",
       "requires": [
         "165",
-        "7930",
-        "8119"
+        "7930"
       ],
       "fileName": "erc-8048.md"
     },
@@ -10310,7 +10341,7 @@
       "status": "Draft",
       "type": "Standards Track",
       "category": "ERC",
-      "author": "Prem Makeig (@nxt3d)",
+      "author": "Prem Makeig (@nxt3d), James MacWhyte (@jmacwhyte)",
       "created": "2025-01-06",
       "requires": [],
       "fileName": "erc-8119.md"
@@ -10332,24 +10363,6 @@
     },
     {
       "proposalType": "ERC",
-      "number": "8122",
-      "title": "Minimal Agent Registry",
-      "status": "Draft",
-      "type": "Standards Track",
-      "category": "ERC",
-      "author": "Prem Makeig (@nxt3d)",
-      "created": "2025-12-17",
-      "requires": [
-        "6909",
-        "7930",
-        "8048",
-        "8049",
-        "8127"
-      ],
-      "fileName": "erc-8122.md"
-    },
-    {
-      "proposalType": "ERC",
       "number": "8126",
       "title": "AI Agent Verification",
       "status": "Final",
@@ -10366,35 +10379,6 @@
         "8004"
       ],
       "fileName": "erc-8126.md"
-    },
-    {
-      "proposalType": "ERC",
-      "number": "8127",
-      "title": "Human Readable Token Identifiers",
-      "status": "Draft",
-      "type": "Standards Track",
-      "category": "ERC",
-      "author": "Prem Makeig (@nxt3d)",
-      "created": "2026-01-14",
-      "requires": [
-        "7930"
-      ],
-      "fileName": "erc-8127.md"
-    },
-    {
-      "proposalType": "ERC",
-      "number": "8143",
-      "title": "Smart Credential Resolution Interface",
-      "status": "Draft",
-      "type": "Standards Track",
-      "category": "ERC",
-      "author": "Prem Makeig (@nxt3d)",
-      "created": "2025-12-15",
-      "requires": [
-        "165",
-        "3668"
-      ],
-      "fileName": "erc-8143.md"
     },
     {
       "proposalType": "ERC",
@@ -10992,7 +10976,7 @@
       "proposalType": "ERC",
       "number": "8330",
       "title": "Subject-Linked NAV Snapshot Oracle",
-      "status": "Last Call",
+      "status": "Final",
       "type": "Standards Track",
       "category": "ERC",
       "author": "Chris Turner <c.turner@kula.com>, David Hay (@david-hay), Reagan Simpson (@krumg111), Collins Musyimi (@Musyimi97)",
@@ -11407,8 +11391,7 @@
       "requires": [
         "165",
         "712",
-        "1271",
-        "6372"
+        "1271"
       ],
       "fileName": "erc-8436.md"
     },
@@ -11998,8 +11981,7 @@
       "author": "Gary Yang (@garyyang-finchip)",
       "created": "2026-11-14",
       "requires": [
-        "165",
-        "6372"
+        "165"
       ],
       "fileName": "erc-8501.md"
     },
@@ -12020,6 +12002,21 @@
         "1271"
       ],
       "fileName": "erc-8506.md"
+    },
+    {
+      "proposalType": "ERC",
+      "number": "8507",
+      "title": "Agent Allowlist Framework",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "ERC",
+      "author": "Gary Yang (@garyyang-finchip)",
+      "created": "2026-11-20",
+      "requires": [
+        "165",
+        "721"
+      ],
+      "fileName": "erc-8507.md"
     },
     {
       "proposalType": "ERC",
@@ -12377,5 +12374,5 @@
       "fileName": "rip-7993.md"
     }
   ],
-  "fetchedAt": "2026-12-07T09:03:30.724Z"
+  "fetchedAt": "2026-12-14T10:18:27.371Z"
 }
