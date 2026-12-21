@@ -287,6 +287,22 @@
     },
     {
       "proposalType": "EIP",
+      "number": "1930",
+      "title": "Gas-Guaranteed CALL Variants",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "Core",
+      "author": "Ronan Sandford (@wighawag)",
+      "created": "2019-04-10",
+      "requires": [
+        "150",
+        "8037",
+        "8141"
+      ],
+      "fileName": "eip-1930.md"
+    },
+    {
+      "proposalType": "EIP",
       "number": "196",
       "title": "Precompiled contracts for addition and scalar multiplication on the elliptic curve alt_bn128",
       "status": "Final",
@@ -1185,11 +1201,11 @@
     {
       "proposalType": "EIP",
       "number": "6493",
-      "title": "SSZ transaction signature scheme",
+      "title": "SSZ signature scheme",
       "status": "Draft",
       "type": "Standards Track",
       "category": "Core",
-      "author": "Etan Kissling (@etan-status), Gajinder Singh (@g11tech), Matt Garnett (@lightclient), Vitalik Buterin (@vbuterin)",
+      "author": "Etan Kissling (@etan-status), Ben Adams (@benaadams), Gajinder Singh (@g11tech), Matt Garnett (@lightclient), Vitalik Buterin (@vbuterin)",
       "created": "2023-02-24",
       "requires": [
         "8526"
@@ -3024,7 +3040,8 @@
         "7825",
         "7851",
         "7976",
-        "8037"
+        "8037",
+        "8565"
       ],
       "fileName": "eip-8141.md"
     },
@@ -3918,8 +3935,7 @@
       "created": "2026-07-18",
       "requires": [
         "6110",
-        "7251",
-        "7732"
+        "7251"
       ],
       "fileName": "eip-8365.md"
     },
@@ -4322,7 +4338,9 @@
         "7002",
         "7251",
         "7685",
-        "7732"
+        "7732",
+        "7928",
+        "7997"
       ],
       "fileName": "eip-8483.md"
     },
@@ -4407,11 +4425,11 @@
     {
       "proposalType": "EIP",
       "number": "8526",
-      "title": "SSZ Keccak Merkleization",
+      "title": "SSZ SHAKE256/320 Merkleization",
       "status": "Draft",
       "type": "Standards Track",
       "category": "Core",
-      "author": "Etan Kissling (@etan-status), Ben Adams (@benaadams), Tamaghna Choudhuri (@RazorClient), Kevaundray Wedderburn (@kevaundray)",
+      "author": "Etan Kissling (@etan-status), Ben Adams (@benaadams), Ivan Litteri (@ilitteri), Tamaghna Choudhuri (@RazorClient), Kevaundray Wedderburn (@kevaundray)",
       "created": "2026-11-30",
       "requires": [
         "7495",
@@ -4436,6 +4454,83 @@
         "8483"
       ],
       "fileName": "eip-8530.md"
+    },
+    {
+      "proposalType": "EIP",
+      "number": "8538",
+      "title": "Precompiles for SLH-DSA Verification",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "Core",
+      "author": "Quantova Inc (@quantova-inc)",
+      "created": "2026-12-05",
+      "requires": [],
+      "fileName": "eip-8538.md"
+    },
+    {
+      "proposalType": "EIP",
+      "number": "8558",
+      "title": "Post-Quantum Orbit Consensus",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "Core",
+      "author": "Francesco D'Amato (@fradamt), Terence (@terencechain)",
+      "created": "2026-12-11",
+      "requires": [
+        "7251",
+        "7732",
+        "8061",
+        "8148",
+        "8205",
+        "8483",
+        "8530"
+      ],
+      "fileName": "eip-8558.md"
+    },
+    {
+      "proposalType": "EIP",
+      "number": "8559",
+      "title": "leanXMSS Signing Protection Interchange",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "Interface",
+      "author": "Manu Nalepa (@nalepae)",
+      "created": "2026-12-14",
+      "requires": [
+        "3076",
+        "8483",
+        "8530"
+      ],
+      "fileName": "eip-8559.md"
+    },
+    {
+      "proposalType": "EIP",
+      "number": "8561",
+      "title": "Raise Maximum Effective Balance to 8192 ETH",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "Core",
+      "author": "Francesco D'Amato (@fradamt), Justin Traglia (@jtraglia)",
+      "created": "2026-12-15",
+      "requires": [
+        "7251"
+      ],
+      "fileName": "eip-8561.md"
+    },
+    {
+      "proposalType": "EIP",
+      "number": "8565",
+      "title": "VOUCH Instruction for ecRecover",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "Core",
+      "author": "Toni Wahrstätter (@nerolation), Mario Vega (@marioevz), Carlos Perez (@CPerezz), lightclient (@lightclient)",
+      "created": "2026-12-17",
+      "requires": [
+        "1153",
+        "8151"
+      ],
+      "fileName": "eip-8565.md"
     },
     {
       "proposalType": "EIP",
@@ -11962,11 +12057,11 @@
     {
       "proposalType": "ERC",
       "number": "8499",
-      "title": "Hash-Based Key Derivation from BIP-39",
+      "title": "Post-Quantum Key Paths for Ethereum Wallets",
       "status": "Draft",
       "type": "Standards Track",
       "category": "ERC",
-      "author": "Johann Barbie (@johba37)",
+      "author": "Johann Barbie (@johba37), Daniel Rocha (@danroc)",
       "created": "2026-11-13",
       "requires": [],
       "fileName": "erc-8499.md"
@@ -12374,5 +12469,5 @@
       "fileName": "rip-7993.md"
     }
   ],
-  "fetchedAt": "2026-12-14T10:18:27.371Z"
+  "fetchedAt": "2026-12-21T09:03:27.142Z"
 }
