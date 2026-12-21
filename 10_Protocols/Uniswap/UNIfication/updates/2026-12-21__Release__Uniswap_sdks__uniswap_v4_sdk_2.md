@@ -1,24 +1,24 @@
 ---
 date: 2026-12-21
-roadmap_ids: [FM-4, PL-2]
+roadmap_ids: [PL-2]
 source: GITHUB_RELEASE
 update_type: PROGRESS
-importance: MEDIUM
-link: "https://github.com/Uniswap/sdks/releases/tag/%40uniswap/v4-sdk%402.5.0"
+importance: LOW
+link: "https://github.com/Uniswap/sdks/releases/tag/%40uniswap/v4-sdk%402.4.8"
 note_type: unification_update
 auto_generated: true
 ---
 
-# [Release] Uniswap/sdks @uniswap/v4-sdk@2.5.0
+# [Release] Uniswap/sdks @uniswap/v4-sdk@2.4.8
 
-> 출처: GITHUB_RELEASE | 2026-12-21 | 관련 항목: [[FM-4]], [[PL-2]]
+> 출처: GITHUB_RELEASE | 2026-12-21 | 관련 항목: [[PL-2]]
 
 ## 요약
-Uniswap v4 SDK 2.5.0 배포를 통해 Universal Router 2.3.x 버전 지원 추가.
-v4 유동성 및 수수료 어댑터와의 연동성을 강화하여 인프라 호환성 확대.
+Uniswap v4 SDK가 2.4.8 패치 버전으로 업데이트되었습니다.
+sdk-core(7.22.1) 및 v3-sdk(3.31.12)의 패키지 의존성이 최신화되었습니다.
 
 ## 시그널
-유니버설 라우터와 v4 간의 SDK 연동성 개선은 v4 메인넷 유동성 통합 및 수수료 어댑터 확장을 위한 기술적 기반을 공고히 하는 단계입니다.
+Uniswap v4 생태계 지원을 위해 코어 SDK 의존성을 최신 상태로 유지하는 패치입니다.
 
 ---
-[원문 보기](https://github.com/Uniswap/sdks/releases/tag/%40uniswap/v4-sdk%402.5.0)
+[원문 보기](https://github.com/Uniswap/sdks/releases/tag/%40uniswap/v4-sdk%402.4.8)
