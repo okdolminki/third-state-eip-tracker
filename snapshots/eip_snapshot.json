@@ -894,6 +894,18 @@
     },
     {
       "proposalType": "EIP",
+      "number": "4758",
+      "title": "Deactivate SELFDESTRUCT",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "Core",
+      "author": "Guillaume Ballet (@gballet), Vitalik Buterin (@vbuterin), Dankrad Feist (@dankrad), Jochem Brouwer (@jochem-brouwer)",
+      "created": "2022-02-03",
+      "requires": [],
+      "fileName": "eip-4758.md"
+    },
+    {
+      "proposalType": "EIP",
       "number": "4762",
       "title": "Statelessness gas cost changes",
       "status": "Draft",
@@ -3040,6 +3052,7 @@
         "7825",
         "7851",
         "7976",
+        "7997",
         "8037",
         "8565"
       ],
@@ -3117,7 +3130,6 @@
       "author": "Liyi Guo (@colinlyguo), Nicolas Consigny (@nconsigny)",
       "created": "2026-02-09",
       "requires": [
-        "1153",
         "3607",
         "7702",
         "8038"
@@ -4332,7 +4344,7 @@
       "status": "Draft",
       "type": "Standards Track",
       "category": "Core",
-      "author": "Potuz (@potuz), Justin Traglia (@jtraglia), Ignacio Hagopian (@jsign), Toni Wahrstätter (@nerolation)",
+      "author": "Potuz (@potuz), Justin Traglia (@jtraglia), Ignacio Hagopian (@jsign), Toni Wahrstätter (@nerolation), Maria Silva (@misilva73)",
       "created": "2026-11-02",
       "requires": [
         "7002",
@@ -4505,6 +4517,18 @@
     },
     {
       "proposalType": "EIP",
+      "number": "8560",
+      "title": "Temporarily Disable Attester Slashings",
+      "status": "Last Call",
+      "type": "Standards Track",
+      "category": "Core",
+      "author": "Nico Flaig (@nflaig), Enrico Del Fante (@tbenr), Potuz (@potuz)",
+      "created": "2026-12-16",
+      "requires": [],
+      "fileName": "eip-8560.md"
+    },
+    {
+      "proposalType": "EIP",
       "number": "8561",
       "title": "Raise Maximum Effective Balance to 8192 ETH",
       "status": "Draft",
@@ -4531,6 +4555,24 @@
         "8151"
       ],
       "fileName": "eip-8565.md"
+    },
+    {
+      "proposalType": "EIP",
+      "number": "8571",
+      "title": "Minimal Ethereum Keystore",
+      "status": "Draft",
+      "type": "Standards Track",
+      "category": "Core",
+      "author": "Mislav Javor (@oxshaman), Chris Hunter (@chunter-cb)",
+      "created": "2026-12-16",
+      "requires": [
+        "4337",
+        "7562",
+        "7702",
+        "7851",
+        "8141"
+      ],
+      "fileName": "eip-8571.md"
     },
     {
       "proposalType": "EIP",
@@ -10709,7 +10751,7 @@
       "proposalType": "ERC",
       "number": "8226",
       "title": "Regulated Agent Mandate",
-      "status": "Draft",
+      "status": "Review",
       "type": "Standards Track",
       "category": "ERC",
       "author": "Ludovico Rossi (@ludovicor-eth) <ludovico@brickken.com>, Dario Lo Buglio (@xaler5) <dario@brickken.com>, Thamer Dridi (@thamerdridi) <thamer@brickken.com>, Nabil El Alami Khalifi (@nabil-brickken) <nabil@brickken.com>",
@@ -11211,7 +11253,7 @@
       "proposalType": "ERC",
       "number": "8376",
       "title": "Token Launch Abuse Detection and Remediation",
-      "status": "Review",
+      "status": "Last Call",
       "type": "Standards Track",
       "category": "ERC",
       "author": "Leigh Cronian (@cybercentry) <leigh.cronian@cybercentry.co.uk>, Chris Johnson <chris@virtuals.io>",
@@ -11514,7 +11556,7 @@
       "status": "Draft",
       "type": "Standards Track",
       "category": "ERC",
-      "author": "namnc (@namnc), Pierre (@dmpierre), kassandra.eth (@kassandraoftroy)",
+      "author": "namnc (@namnc), Pierre (@dmpierre), kassandra.eth (@kassandraoftroy), hynd (@0xakk0r0kamui)",
       "created": "2026-08-28",
       "requires": [
         "5564",
@@ -12469,5 +12511,5 @@
       "fileName": "rip-7993.md"
     }
   ],
-  "fetchedAt": "2026-12-21T09:03:27.142Z"
+  "fetchedAt": "2026-12-28T09:03:27.203Z"
 }
